@@ -5,7 +5,15 @@ A solar charge controller. Designed to work with a cheap off-the-shelf power sup
 
 [[images/charts2.png]]
 
-It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get _many times_ the energy from your panel than if you connected it directly. Plus you get pretty charts and 
+* Costs less than $40 in total parts
+* Works with 12 - 82VDC Solar Panels, (enabling big and efficient strings of panels!)
+* Works with 3 - 60VDC batteries. Directly charge your high-voltage eBike batteries!
+* Is open source, modify it as you wish!
+* Connects to your MQTT smart home
+* Lets you own your own data
+* Gives you graphs and charts about your system from anywhere
+
+It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get _many times_ the energy from your panel than if you connected it directly. (needs citation & real statistic 😅)
 
 ## System Block Diagram
 [[images/block_diagram.png]]
