@@ -23,7 +23,7 @@ JOIN US, FREE THE SUN!!
    * The Drok's silly little fan isn't nearly enough when running 300W dropping 72V down to 24 (what I do).. it will melt it's main switching MOSFET within the hour (I've done this many times, see the replacement part note above).
    * The included mini fan only kicks-in over \~3A– the MOSFET melts down far before that when using high input voltages.
    * Instead we'll use a 80mm computer fan powered by a super cheap LM2596 regulator board with the *ENABLE* pin connected to the Drok's output-enabled pin. Now the big, quiet, 80mm fan will come on whenever the Drok's output is enabled.. it's perfect.
-   * [![wiring](https://i.imgur.com/lXfQJAFt.jpg)](/opensolarproject/FreeTheSun/wiki/images/psufan_enabled.jpeg)
+   * [![wiring](https://i.imgur.com/lXfQJAFt.jpg)](/opensolarproject/FreeTheSun/wiki/images/psufan_enabled.jpeg) [![wiring](https://i.imgur.com/NIxKUIZt.jpg)](/opensolarproject/FreeTheSun/wiki/images/psufan_side.jpeg)
    * On the LM2596: Desolder the furthest-right pin while gently bending it up with a small screwdriver or knife. Solder a wire from that to:
    * The Drok's pin on the bottom right next to the 'R032' jumper. See the photo.
 * Wiring in the fan
