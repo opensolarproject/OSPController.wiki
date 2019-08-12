@@ -20,3 +20,6 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 
 ## What it looks like
 [[images/layed_out.jpeg]]
+
+## Go fourth, build one!
+Head over to the [parts list and build steps](https://github.com/opensolarproject/FreeTheSun/wiki/BUILD-ONE) page!
