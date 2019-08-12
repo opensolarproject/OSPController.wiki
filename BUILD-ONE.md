@@ -16,6 +16,7 @@ JOIN US, FREE THE SUN!!
   - _bonus thing: replacement transistors that work great in case you run without a fan and melt one.. like me. [amazon](https://www.amazon.com/gp/product/B00CHTLAIS). You almost certainly won't need them but pro-tip just in case._
 
 # Building it
+
 ## Setting up the PSU
 * Print a case. The Drok PSU is awfully exposed.. so I designed a case.
    * Here's my [thingiverse design](https://www.thingiverse.com/thing:3778560). Prints in \~1.5h without supports.
@@ -33,7 +34,6 @@ JOIN US, FREE THE SUN!!
 - Solder headers going down (away from the direction the display faces) for the Drok's UART. They're on the right of the display and labeled *T G R V*
    * Important: that V-pin is 5V but has very little capacity. Don't use this to power your ESP32.. I destroyed a Drok and an esp32 trying that 😖.
 
-* Soldering in the UART pins
 ### Setting up the ESP
 - Solder headers to GND, pin 36 (involt read pin), and pin 16 & 17 (tx/rx)
 - Adding capacitors
