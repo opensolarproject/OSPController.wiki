@@ -1,4 +1,4 @@
-| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](Why,-Background,-About) |
+| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 Welcome to the Open Solar Project FreeTheSun!
@@ -28,4 +28,4 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 Head over to the [parts list and build steps](Step-1%3A-Parts-List) page!
 
 ## About me / this project
-Here's a page on [the story](Why,-Background,-About) of this project and the reason for its being
+Here's a page on [the story](About) of this project and the reason for its being
