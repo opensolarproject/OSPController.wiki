@@ -1,4 +1,4 @@
-| [< Step 1](Step_1:_Parts_List) | [Home](Home) | [> Step 3](Step_3:_Software_Setup) |
+| [< Step 1](Step_1%3A_Parts_List) | [Home](Home) | [> Step 3](Step_3%3A_Software_Setup) |
 | --- | --- | --- |
 
 # Building it
