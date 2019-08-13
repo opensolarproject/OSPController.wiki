@@ -16,3 +16,4 @@
 
   - _bonus thing: replacement transistors that work great in case you run without a fan and melt one.. like me. [amazon](https://www.amazon.com/gp/product/B00CHTLAIS). You almost certainly won't need them but pro-tip just in case._
 
+### Next step, [build the hardware](Step-1%3A-Parts-List)

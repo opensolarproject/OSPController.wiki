@@ -20,7 +20,9 @@
   * Use the serial monitor to set mqttServ, mqttUser, mqttPass, mqttFeed, then run `save` and `connect`. or:
   * `curl mppt.local --data "mqttServ=192.168.1.2&mqttUser=mpptuser&mqttPass=mypassword&mqttFeed=solar/mppt&save=on&connect=on"`
 
-Interested in seeing that data? Head over to [Step 4, Data Visualization](Step-4%3A-Data-Visualization)!
+
+### Next step, [see the data](Step-4%3A-Data-Visualization)
+Interested in seeing that data? Keep going.
 
 ----------
 ## Some MQTT DB (Mosquitto) thoughts / my setup
