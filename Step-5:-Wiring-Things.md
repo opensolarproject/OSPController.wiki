@@ -1,4 +1,4 @@
-| [ < Step 3 ](Step-4%3A-Data-Visualization) | [Home](Home) | > |
+| [ < Step 4 ](Step-4%3A-Data-Visualization) | [Home](Home) | > |
 | --- | --- | --- |
 
 ## Wire everything together
