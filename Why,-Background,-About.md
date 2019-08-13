@@ -1,9 +1,16 @@
+| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](Why,-Background,-About) |
+| --- | --- | --- | --- | --- | --- | --- |
+
+
+## Charging the wheel
 I wanted to charge my [eWheel](https://www.ewheels.com/product/new-king-song-18xl-1554wh-battery-2000w-motor/) with solar. Yes, adding *extra nerd* to nerd, but it's going to take some smart shit to fix our planet so settle down and solar-up.
 
+## Getting a panel
 I found a HUGE 2 meter x 1 meter solar panel locally on craigslist from an ex-installer who never used it.. 450W for $50. He was just excited to see it finally get used (he was going to make a table out of it but didn't have any space in his 50sq ft San Fransisco apartment 😅).
 
 The trouble is that this utility-scale super efficient panel is open-circuit 84VDC. Ouch. *Zero* cheap MPPTs will run a panel of that high a voltage. Turns out lots of people would rather run at higher voltages like 60-80V though, it's way easier to add panels together in series and use the same small-gauge wire.
 
+## Supplying the power
 Turns out my favorite swiss-army-knife for power-conversion, my $22 Drok [DKP6012](https://www.amazon.com/gp/product/B071LGTTRN), has a [*secret uart*](https://benjames.io/2018/06/29/secret-uart-on-chinese-dcdc-converters/) and can be interfaced-with via serial. And so can my Drok [Boost converter](https://www.amazon.com/gp/product/B01GFVI6R6)! A plan was formed.
 
 I found some excellent used LiFePO4 batteries on craigslist and set-about making my own MPPT to tie it all together, of course using my favorite microcontroller, the venerable ESP32. It'd have the ADC resolution I'd need to accurately read the input voltage, enough uarts to talk to everything, and WiFi so I could interface and exfiltrate the data.
