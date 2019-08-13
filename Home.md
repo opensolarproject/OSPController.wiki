@@ -5,12 +5,12 @@ A solar charge controller. Designed to work with a cheap off-the-shelf power sup
 
 [[images/charts2.png]]
 
-* Costs less than $40 in total parts
+* Costs less than [$40 in total parts](BUILD-ONE)
 * Works with 12 - 82VDC Solar Panels, (enabling big and efficient strings of panels!)
 * Works with 3 - 60VDC batteries. Directly charge your high-voltage eBike batteries!
 * Is open source, modify it as you wish!
 * Connects to your MQTT smart home
-* Lets you own your own data
+* Lets you own [your own data](Software-Setup)
 * Gives you graphs and charts about your system from anywhere
 
 It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get _many times_ the energy from your panel than if you connected it directly. (needs citation & real statistic 😅)
@@ -22,4 +22,7 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 [[images/layed_out.jpeg]]
 
 ## Go fourth, build one!
-Head over to the [parts list and build steps](https://github.com/opensolarproject/FreeTheSun/wiki/BUILD-ONE) page!
+Head over to the [parts list and build steps](BUILD-ONE) page!
+
+## About me / this project
+Here's a page on [the story](Why,-Background,-About) of this project and the reason for its being
