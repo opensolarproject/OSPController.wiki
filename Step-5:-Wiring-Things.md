@@ -1,4 +1,4 @@
-| [ < Step 4 ](Step-4%3A-Data-Visualization) | [Home](Home) | > |
+| [ < Step 4 ](Step-4%3A-Data-Visualization) | [Home](Home) | [About](Why,-Background,-About) |
 | --- | --- | --- |
 
 ## Wire everything together
