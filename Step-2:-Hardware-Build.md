@@ -26,5 +26,6 @@
    * [![wiring](https://i.imgur.com/UwrgER1t.jpg)](/opensolarproject/FreeTheSun/wiki/images/esp-caps.jpg)
    * Two caps are needed on the back side of the ESP board. One from ground to pin 36 (involt) and one from GND to 17 (rx)
 - Voltage divider: I used a 3.3kΩ and 100kΩ resistor to make a voltage divider to drop the 84V input down to within 3.3 for the ESP. You'll need to do the same for yours.
-- Flash firmware, setup wifi, setup mqtt see: [software setup page](Software-Setup)
+- Flash firmware.
 
+The next step is to setup the wifi and setup mqtt database. [Head there now!](Step-3%3A-Software-Setup)
