@@ -1,4 +1,4 @@
-| [< Step 2](Step-2%3A-Hardware-Build) | [Home](Home) | [> Step 4](Step-4%3A-Data-Visualization) |
+| [ < Step 2 ](Step-2%3A-Hardware-Build) | [Home](Home) | [ Step 4 > ](Step-4%3A-Data-Visualization) |
 | --- | --- | --- |
 
 ## Download, Compile, Upload

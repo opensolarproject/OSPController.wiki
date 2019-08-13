@@ -1,4 +1,4 @@
-| < | [Home](Home) | [> Step 2](Step-2%3A-Hardware-Build) |
+| < | [Home](Home) | [ Step 2 > ](Step-2%3A-Hardware-Build) |
 | --- | --- | --- |
 
 # Parts List
