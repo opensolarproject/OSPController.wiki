@@ -1,4 +1,4 @@
-| [< Step 3](Step-3%3A-Software-Setup) | [Home](Home) | > |
+| [< Step 3](Step-3%3A-Software-Setup) | [Home](Home) | [< Step 5](Step-5%3A-Wiring-Things) |
 | --- | --- | --- |
 
 ## Charts, visualization, graphs, oh my!
