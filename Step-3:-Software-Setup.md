@@ -2,7 +2,7 @@
 | --- | --- | --- |
 
 ## Download, Compile, Upload
-- Download (a zip of the project)[https://github.com/opensolarproject/FreeTheSun/archive/master.zip] or `git clone https://github.com/opensolarproject/FreeTheSun/`
+- Download (a zip of the project)[https://github.com/opensolarproject/OSPController/archive/master.zip] or `git clone https://github.com/opensolarproject/OSPController/`
 - Open it in Arduino
   * You'll need the ESP32 core for Arduino.. see [here](https://github.com/espressif/arduino-esp32) for instructions
 - Choose your ESP32 board (mine is the wemos lolin32)
@@ -26,7 +26,7 @@ Interested in seeing that data? Keep going.
 
 ----------
 ## Some MQTT DB (Mosquitto) thoughts / my setup
-- Right now FreeTheSun only supports one MQTT DB (planning on changing this though).
+- Right now OSPController only supports one MQTT DB (planning on changing this though).
 - I personally run a mosquitto server locally then forward some variables (using a bash script) out to [adafruit.io](https://adafruit.io) for really nice charts and dashboards.
 - I run Mosquitto locally unencrypted with a separate user/pass for each thing connecting-in. I then use Haproxy to forward an SSL-only port of Mosquitto out to the public internet using my already-setup let's encrypt cert. Haproxy is kinda amazeballs. (⚽️😲🏐) It'll let you forward any tcp connection of unknown protocol as now-encrypted TLS TCP. Here's what's in my haproxy.cfg:
 ```
