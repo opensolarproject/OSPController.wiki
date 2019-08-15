@@ -1,5 +1,5 @@
-| [ < Step 2 ](Step-2%3A-Hardware-Build) | [Home](Home) | [ Step 4 > ](Step-4%3A-Data-Visualization) |
-| --- | --- | --- |
+| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | 3:Software | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ## Download, Compile, Upload
 - Download (a zip of the project)[https://github.com/opensolarproject/OSPController/archive/master.zip] or `git clone https://github.com/opensolarproject/OSPController/`

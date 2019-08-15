@@ -1,5 +1,5 @@
-| [ < Step 3 ](Step-3%3A-Software-Setup) | [Home](Home) | [ Step 5 > ](Step-5%3A-Wiring-Things) |
-| --- | --- | --- |
+| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | 4:Data | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ## Charts, visualization, graphs, oh my!
 Why else would you connect your stuff to the network than to have pretty data visualization??
