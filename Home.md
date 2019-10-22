@@ -22,6 +22,7 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 [[images/block_diagram.png]]
 
 ## What it looks like
+[[images/roof.jpeg]]
 [[images/layed_out.jpeg]]
 
 ## Go fourth, build one!
