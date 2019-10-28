@@ -2,17 +2,25 @@
 | --- | --- | --- | --- | --- | --- | --- |
 
 ## Download, Compile, Upload
-- Download (a zip of the project)[https://github.com/opensolarproject/OSPController/archive/master.zip] or `git clone https://github.com/opensolarproject/OSPController/`
-- Open it in Arduino
-  * You'll need the ESP32 core for Arduino.. see [here](https://github.com/espressif/arduino-esp32) for instructions
-- Choose your ESP32 board (mine is the wemos lolin32)
-- Plug in your board to USB, choose your serial port
-- Upload
+Two ways:
+- Go to the [latest releases](https://github.com/opensolarproject/OSPController/releases) and download the firmware.bin
+- flash with esptool.py: `esptool.py --chip esp32 --port /dev/tty.SLAB_USBtoUART write_flash 0`
+- Use your favorite serial monitor to configure 
+  * _must send whole lines at once, so line-buffered sending.. gnu screen won't work. Arduino IDE will, `pio device monitor` will._
+
+** *OR* **
+- Clone the project 
+  * `git clone https://github.com/opensolarproject/OSPController/ && cd OSPController`
+  * or download [a zip of the project](https://github.com/opensolarproject/OSPController/archive/master.zip)
+- Open the project in PlatformIO (atom or VSCode)
+  * Use the GUI's upload button
+  * or run `pio run -t upload` if you've got platformio configured and ready to go.
+- Now use the platformio monitor button / `pio device monitor` to open the CLI and:
 
 ## Configure WiFi
-- Open the Serial Port Monitor (top left button)
-- You can type _help_ for a list of values, actions, and prefs
-- type `wifiap mynetwork` and return, then `wifipass mypassword` (using, you know, your ap and password for your wifi)
+- Using a serial monitor you can send commands to save the wifi credentials
+- Type _help_ for a list of values, actions, and prefs
+- Send `wifiap mynetwork, then `wifipass mypassword`, then `save ` (using, you know, your ap and password for your wifi)
 - it should say it connected! You should now be able to `ping mppt.local` on your computer and go to http://mppt.local/ in your browser
 
 ## Configure MQTT DB (Mosquitto)
