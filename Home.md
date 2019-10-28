@@ -1,7 +1,12 @@
 | Home | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
-Welcome to the Open Solar Project _Controller_!
+<img align="left" src="https://avatars1.githubusercontent.com/u/53953954?s=200">
+
+## Welcome to the Open Solar Project _Controller_! ☀️🕹
+
+_DC -> DC -> DC_ Solar. With a single used solar panel, a few used batteries, and $40 in parts you can power your life, transportation and all. ESP32 Arduino + DC-DC buck-converter + Solar Panel + Battery = **internet-connected, privately hosted smart solar MPPT power system**.
+<br clear="both"/>
 
 ## What is this exactly?
 A solar charge controller. Designed to work with a cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
@@ -24,6 +29,14 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 ## What it looks like
 [[images/roof.jpeg]]
 [[images/layed_out.jpeg]]
+
+## What can you power with DC anyway?
+Most things in your life run on DC, you're just wasting power converting AC->DC with a trillion little 'wall-worts'. Get a couple super-efficient DC-DC converters and power:
+- Your ebike, escooter .. eunicycle? I use a cheap high-power [DC-DC boost converter](https://www.amazon.com/Numerical-Regulator-10V-120V-Converter-Adjustable/dp/B01GFVI6R6)
+- Your 3D printer! They mostly all run at 24V, peak ~8A (when the heated bed is heating)
+- Your lights– led arrays, fairy lights, recessed lighting
+- Your laptop (I use this [USB-C power adapter](https://www.coolgear.com/product/usb-car-charger-board-60w-high-power-pcb) which accepts 12V up through the 28V max of my lifepo4 packs- and will output 20V/3A. M  y macbook is very happy)
+- A classic AC inverter to power your fridge, washer-dryer, etc.
 
 ## Go fourth, build one!
 Head over to the [parts list and build steps](Step-1%3A-Parts-List) page!
