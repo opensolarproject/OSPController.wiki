@@ -36,6 +36,7 @@ Most things in your life run on DC, you're just wasting power converting AC->DC 
 - Your 3D printer! They mostly all run at 24V, peak ~8A (when the heated bed is heating)
 - Your lights– led arrays, fairy lights, recessed lighting
 - Your laptop (I use this [USB-C power adapter](https://www.coolgear.com/product/usb-car-charger-board-60w-high-power-pcb) which accepts 12V up through the 28V max of my lifepo4 packs- and will output 20V/3A. M  y macbook is very happy)
+- Your router & cable internet modem! When your power goes out your cable connection _almost never_ does too. I've provided internet to my whole building during our recent blackout. These devices usually run on 12V, those DC-DC converters cost pennies.
 - A classic AC inverter to power your fridge, washer-dryer, etc.
 
 ## Go fourth, build one!
