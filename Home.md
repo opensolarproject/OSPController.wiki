@@ -9,12 +9,12 @@ _DC -> DC -> DC_ Solar. With a single used solar panel, a few used batteries, an
 <br clear="both"/>
 
 ## What is this exactly?
-A solar charge controller. Designed to work with a cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
+A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
 
 [[[images/charts2.png]]](Step-4%3A-Data-Visualization)
 
 * Costs less than [$40 in total parts](Step-1%3A-Parts-List)
-* Works with 12 - 82VDC Solar Panels, (enabling big and efficient strings of panels!)
+* Works with 12 - 82VDC Solar Panels, (enabling big and efficient series strings of panels!)
 * Works with 3 - 60VDC batteries. Directly charge your high-voltage eBike batteries!
 * Is open source, modify it as you wish!
 * Connects to your MQTT smart home
@@ -33,9 +33,9 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 ## What can you power with DC anyway?
 Most things in your life run on DC, you're just wasting power converting AC->DC with a trillion little 'wall-worts'. Get a couple super-efficient DC-DC converters and power:
 - Your ebike, escooter .. eunicycle? I use a cheap high-power [DC-DC boost converter](https://www.amazon.com/Numerical-Regulator-10V-120V-Converter-Adjustable/dp/B01GFVI6R6)
-- Your 3D printer! They mostly all run at 24V, peak ~8A (when the heated bed is heating)
+- Your 3D printer! They mostly all run at 24V, peak ~8A (when the bed is heating)
 - Your lights– led arrays, fairy lights, recessed lighting
-- Your laptop (I use this [USB-C power adapter](https://www.coolgear.com/product/usb-car-charger-board-60w-high-power-pcb) which accepts 12V up through the 28V max of my lifepo4 packs- and will output 20V/3A. M  y macbook is very happy)
+- Your laptop (I use this [USB-C power adapter](https://www.coolgear.com/product/usb-car-charger-board-60w-high-power-pcb) which accepts 12V up through the 28V max of my lifepo4 packs- and will output 20V/3A. My macbook is very happy)
 - Your router & cable internet modem! When your power goes out your cable connection _almost never_ does too. I've provided internet to my whole building during our recent blackout. These devices usually run on 12V, those DC-DC converters cost pennies.
 - A classic AC inverter to power your fridge, washer-dryer, etc.
 
