@@ -10,7 +10,7 @@
 | Fan regulator | $2-$8 | [amazon 5pack](https://www.amazon.com/gp/product/B07KQ6ZFXG) | the LM2596 |
 | Caps & resistors | $0.02-$8 |  | _Need_ a couple of 1.0 µF (or so) Capacitors and common 1-100k resistors (depending on your input voltage). If you don't have any get a variety pack from amazon or aliexpress. |
 | Wire. | Depends! |  | UV resistant solar cabling, look for _solar cabling_ at your favorite store. 12AWG is okay for 10A max. You'll want zip ties to strain-relief everything. |
-| Connectors | $5? |  | XT-60 or Anderson powerpulls or some nylon marine connectors. |
+| Connectors | $5? |  | For indoor use you can use XT-60 or Anderson powerpulls or some nylon marine connectors. For outdoor use you'll want to use IP67 MC4 solar connectors. Go to the [wiring page](Step-5%3A-Wiring-Things) for more info on how I'm not an expert on the outdoor part of a solar power system! |
 | Solar panel(s) | | (TODO) |
 | Batteries | | (TODO) |
 
