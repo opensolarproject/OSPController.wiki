@@ -9,7 +9,7 @@
 | 80mm CPU Fan | $2-$8 | [amazon example](https://www.amazon.com/gp/product/B00N1Y50QQ) | any cheap thing you've got will do, 5V/12V whatever |
 | Fan regulator | $2-$8 | [amazon 5pack](https://www.amazon.com/gp/product/B07KQ6ZFXG) | the LM2596 |
 | Caps & resistors | $0.02-$8 |  | _Need_ a couple of 1.0 µF (or so) Capacitors and common 1-100k resistors (depending on your input voltage). If you don't have any get a variety pack from amazon or aliexpress. |
-| Wire. | $2-$10 |  | Lots of Wire. Long stuff to get to your panel: Speaker wire works great. |
+| Wire. | Depends! |  | UV resistant solar cabling, look for _solar cabling_ at your favorite store. 12AWG is okay for 10A max. You'll want zip ties to strain-relief everything. |
 | Connectors | $5? |  | XT-60 or Anderson powerpulls or some nylon marine connectors. |
 | Solar panel(s) | | (TODO) |
 | Batteries | | (TODO) |
