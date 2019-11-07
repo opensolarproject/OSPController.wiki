@@ -25,7 +25,7 @@
 ## Battery install
 | Thing | ~Price | Links | Notes |
 | --- | --- | --- | --- |
-| Batteries | existing-$100-500 | | Search craigslist for LiFePO4, there's often lots of used batteries if you do some research. jehugarcia [on youtube](https://www.youtube.com/user/jehugarcia) has lots of tutorials, hook-ups, and tips. |
+| Batteries | depends | | You can directly charge your ebike battery.. or, like I do, charge a stationary battery during the day and then run & charge everything from that any time you'd like. Search craigslist for LiFePO4, there's often lots of used batteries if you do some research. jehugarcia [on youtube](https://www.youtube.com/user/jehugarcia) has lots of tutorials, hook-ups, and tips. |
 | DC Breaker | ~$23 | [amazon example](https://www.amazon.com/Tocas-Surface-Mount-Circuit-Breakers-Waterproof/dp/B07D7T3ZR5) | Wire this between your battery and everything else. You _NEED_ fuses on your battery. My LiFePO4 batteries will put _several thousand_ amps through any short-circuit for example. Any crushed wire or inadvertent connection should set you back a $0.50 fuse– _not your life_. |
 | Fuse block | $10-30 | [amazon search](https://www.amazon.com/s?k=Fuse+Block+with+fuses+6) | Fuse blocks give you per-device fusing and a nice way to distribute power without soldering some sort of wiring harness (bad idea). May want some extra fuses: [amazon search](https://www.amazon.com/s?k=automotive+fuses) (or just ask for a few at a car repair shop) |
 | Indoor wiring | $10-30 | | Indoor wiring is up to you. Since you've *installed fuses/breakers* (so you won't short circuit your battery when when your cable breaks) you can use the appropriate gauge speaker wire to wire your gadgets. |
