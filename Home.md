@@ -21,7 +21,7 @@ A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi mic
 * Lets you own [your own data](Step-4%3A-Data-Visualization)
 * Gives you graphs and charts about your system from anywhere
 
-It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get _many times_ the energy from your panel than if you connected it directly. (needs citation & real statistic 😅)
+It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get far more energy from your panel than if you connected it directly and full control of your charge profile– a requirement for lithium cells.
 
 ## System Block Diagram
 [[images/block_diagram.png]]
