@@ -8,6 +8,9 @@
 _DC -> DC -> DC_ Solar. With a single used solar panel, a few used batteries, and $40 in parts you can power your life, transportation and all. ESP32 Arduino + DC-DC buck-converter + Solar Panel + Battery = **internet-connected, privately hosted smart solar MPPT power system**.
 <br clear="both"/>
 
+## Join the community
+Join the _Discord Channel_ [discord.gg/MRQvKR](https://discord.gg/MRQvKR) to talk shop, get ideas, get help, triage issues, and share success!
+
 ## What is this exactly?
 A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
 
