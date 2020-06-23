@@ -11,6 +11,11 @@ _DC -> DC -> DC_ Solar. With a single used solar panel, a few used batteries, an
 ## Join the community
 Join the _Discord Channel_ [discord.gg/MRQvKR](https://discord.gg/MRQvKR) to talk shop, get ideas, get help, triage issues, and share success!
 
+## Who is this for?
+This is an _enthusiasts project_ at this point. If you'd like a plug-and-play system then MPPTs are a very cheap commodity device at this point. 
+
+This is for: ☀️ someone that's a battery-geek and wants to be able to charge any battery to any voltage (under your solar panel's mppt voltage), ☀️ someone that really wants to get an idea for how solar works, ☀️ someone who wants to do data science on their solar powered life, ☀️ someone who likes ESP32s as much as I do, and/or ☀️ you have a higher voltage solar panel / array (up to ~82V) and can't use anything else. Tell us about your setup/ideas [in the _Discord Channel_ discord.gg/MRQvKR](https://discord.gg/MRQvKR) and we'll help!
+
 ## What is this exactly?
 A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
 
@@ -44,6 +49,7 @@ Most things in your life run on DC, you're just wasting power converting AC->DC 
 
 ## Go fourth, build one!
 Head over to the [parts list and build steps](Step-1%3A-Parts-List) page!
+Seriously, [ping the _Discord Channel_ discord.gg/MRQvKR](https://discord.gg/MRQvKR) with your setup/plans first. I want to get you on the right track.
 
 ## About me / this project
 Here's a page on [the story](About) of this project and the reason for its being
