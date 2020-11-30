@@ -1,4 +1,4 @@
-| Home | [1:Parts](Step-1%3A-Parts-List) | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
+| Home | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 <img align="left" src="https://avatars1.githubusercontent.com/u/53953954?s=200">
@@ -19,14 +19,14 @@ This is for: ☀️ someone that's a battery-geek and wants to be able to charge
 ## What is this exactly?
 A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
 
-[[[images/charts2.png]]](Step-4%3A-Data-Visualization)
+[[[images/charts2.png]]](Step-4-Data-Visualization)
 
-* Costs less than [$40 in total parts](Step-1%3A-Parts-List)
+* Costs less than [$40 in total parts](Step-1-Parts-List)
 * Works with 12 - 82VDC Solar Panels, (enabling big and efficient series strings of panels!)
 * Works with 3 - 60VDC batteries. Directly charge your high-voltage eBike batteries!
 * Is open source, modify it as you wish!
 * Connects to your MQTT smart home
-* Lets you own [your own data](Step-4%3A-Data-Visualization)
+* Lets you own [your own data](Step-4-Data-Visualization)
 * Gives you graphs and charts about your system from anywhere
 
 It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximum_power_point_tracking) solar controller which means you get far more energy from your panel than if you connected it directly and full control of your charge profile– a requirement for lithium cells.
@@ -48,7 +48,7 @@ Most things in your life run on DC, you're just wasting power converting AC->DC 
 - A classic AC inverter to power your fridge, washer-dryer, etc.
 
 ## Go fourth, build one!
-Head over to the [parts list and build steps](Step-1%3A-Parts-List) page!
+Head over to the [parts list and build steps](Step-1-Parts-List) page!
 Seriously, [ping the _Discord Channel_ discord.gg/GtR3JShfGu](https://discord.gg/GtR3JShfGu) with your setup/plans first. I want to get you on the right track.
 
 ## About me / this project

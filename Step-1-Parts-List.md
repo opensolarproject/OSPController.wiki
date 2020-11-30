@@ -1,4 +1,4 @@
-| [Home](Home) | 1:Parts | [2:Hardware](Step-2%3A-Hardware-Build) | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
+| [Home](Home) | 1:Parts | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 ## MPPT Parts List
@@ -23,7 +23,7 @@
 
 
 ## Solar install
-* _Go to the [wiring page](Step-5%3A-Wiring-Things) for more info on how I'm _not an expert_ on the outdoor part of a solar power system! These are some general things you'll need, not an exhaustive list._
+* _Go to the [wiring page](Step-5-Wiring-Things) for more info on how I'm _not an expert_ on the outdoor part of a solar power system! These are some general things you'll need, not an exhaustive list._
 
 | Thing | ~Price | Notes |
 | --- | --- | --- |
@@ -44,4 +44,4 @@
 | Indoor wiring | $10-30 | | Indoor wiring is up to you. Since you've *installed fuses/breakers* (so you won't short circuit your battery when when your cable breaks) you can use the appropriate gauge speaker wire to wire your gadgets. |
 | Indoor connectors | | | For your indoor connectors use whatever you'd like. I use XT-60, there's also Anderson powerpulls, nylon marine connectors, Deans, etc. |
 
-### Next step, [build the hardware](Step-1%3A-Parts-List)
+### Next step, [build the hardware](Step-1-Parts-List)

@@ -1,4 +1,4 @@
-| [Home](Home) | [1:Parts](Step-1%3A-Parts-List) | 2:Hardware | [3:Software](Step-3%3A-Software-Setup) | [4:Data](Step-4%3A-Data-Visualization) | [5:Wiring](Step-5%3A-Wiring-Things) | [About](About) |
+| [Home](Home) | [1:Parts](Step-1-Parts-List) | 2:Hardware | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 # Building it
@@ -15,7 +15,7 @@
    * [![wiring](https://i.imgur.com/lXfQJAFt.jpg)](/opensolarproject/OSPController/wiki/images/psufan_enabled.jpeg) [![wiring](https://i.imgur.com/NIxKUIZt.jpg)](/opensolarproject/OSPController/wiki/images/psufan_side.jpeg)
      - On the LM2596: Desolder the furthest-right pin while gently bending it up with a small screwdriver or knife. Solder a wire from that to:
      - The Drok's pin on the bottom right next to the 'R032' jumper. See the photo.
-   * _If a fan fails usually you'll just kill a MOSFET. See the [parts list](Step-1%3A-Parts-List) optional section for a replacement._
+   * _If a fan fails usually you'll just kill a MOSFET. See the [parts list](Step-1-Parts-List) optional section for a replacement._
 2. **Set the LM2596 output voltage _before connecting the fan_**
    * First power-up the LM2596 and adjust the output voltage (using a screwdriver on the blue screw-potentiometer). I find they usually need to be turned counterclockwise ~4 times.
      - Turn it down to 5V, connect your fan, then adjust to where you'd like.
@@ -39,4 +39,4 @@
 > [![wiring](https://i.imgur.com/UwrgER1t.jpg)](/opensolarproject/OSPController/wiki/images/esp-caps.jpg)
 
 
-The next step is to setup the wifi and setup mqtt database. [Head there now!](Step-3%3A-Software-Setup)
+The next step is to setup the wifi and setup mqtt database. [Head there now!](Step-3-Software-Setup)
