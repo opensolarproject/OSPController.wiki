@@ -33,20 +33,24 @@
 
 ## Setting up the ESP32
 
-### 5. ESP32 to Drok Jumper Wires
-   - pin 32 to involt read pin
-   - pin 16/17 to R/T (_Note:_ RX to R and TX to T)
+### 5. ESP32 to Power Supply
+   - pin 16(RX) / 17(TX) / 14(GND) to R/T/G
+
+     (_Note:_ RX to R and TX to T with Drok)
 
      [![wiring](images/ESP32-WROOM_CP2102_Pinout_thumbnail.jpg)](images/ESP32-WROOM_CP2102_Pinout_painted.jpg)
 
-     I always paint a red dot next to jumper wires to keep them straight.
+     I always paint a dot to align wires and pins to reduce chance of shorting out modules.
 
-### 6. Voltage divider
-   
+### 6. ESP32 to Solar Panel
+   - pin 7(GPIO32) / 32(GND) to solar +ve/-ve using voltage divider as follows:
    - Use a 3.3kΩ and 100kΩ resistor to make a [voltage divider](https://en.wikipedia.org/wiki/Voltage_divider) to drop the input voltage down to within 3.3 for the ESP. Check your wiring with a volt meter before connecting it to your ESP.
 
    ![](images/layed_out.jpg)
 
+### 7. Temperature monitoring
+   - development pending - [Adjust Charging for Temperature Changes](https://github.com/opensolarproject/OSPController/issues/20)
+   - pin 13(GPIO12) / 1(3.3V) / 38(GND) to DS18B20 module.   
 
 ## Fixing unstable involt measurements
 
