@@ -1,6 +1,5 @@
-| [Home](Home) | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | About |
+| [Home](Home) | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
-
 
 ## Charging the wheel
 I wanted to charge my [eWheel](https://www.ewheels.com/product/new-king-song-18xl-1554wh-battery-2000w-motor/) with solar. Yes, adding *extra nerd* to nerd, but it's going to take some smart shit to fix our planet so settle down and solar-up.

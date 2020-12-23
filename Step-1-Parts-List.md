@@ -1,4 +1,4 @@
-| [Home](Home) | 1:Parts | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
+| [Home](Home) | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 ## MPPT Parts List
@@ -9,7 +9,7 @@
 | LM2596 or LM2596-HV | $2-$8 | [amazon 5pack](https://www.amazon.com/gp/product/B07KQ6ZFXG) [[ali search](https://www.aliexpress.com/wholesale?SearchText=LM2596)] | Your DROK is _amazing_ but **fails** at cooling. **The fan only turns on at 5A** or above, and it can easily get toasty after hours at 2A. My solution is power the fan with a super cheap LM2596. It's a 3.0-40V to 1.5-35V voltage regulator that can also be used to power your ESP32. If your battery is > 40V (mine is) you'll want the LM2596-HV instead. See the  |
 | Misc small parts | ~$0.10 | | You'll need a 3.3kΩ and 100kΩ resistor, about 5 'female-to-female 0.1" jumper wires', a couple male 0.1" header pins, access to a soldering+iron and a volt meter, and some heat shrink. Any local hackerspace/makerspace will have these. |
 
-| [[images/charging.jpeg]] | [[images/layed_out.jpeg]] |
+| ![](images/charging.jpg) | ![](images/layed_out.jpg) |
 | --- | --- |
 
 ## Optional / Useful things
@@ -32,7 +32,7 @@
 | Zip Ties | ~5 | You'll want zip ties to strain-relief everything so the connectors don't fail over time, _especially_ outdoors. |
 | Connectors | $5-20 | Connecting to your panel outdoors will usually use IP67 MC4 solar connectors [like these](https://www.amazon.com/dp/B07R8BXH6B). |
 
-| [[images/roof.jpeg]] |
+| ![](images/roof.jpg) |
 | --- |
 
 ## Battery install

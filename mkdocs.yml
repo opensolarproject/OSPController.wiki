@@ -1,0 +1,18 @@
+site_name: OSPController
+
+docs_dir: ''
+
+use_directory_urls: false
+
+nav:
+    - Home: index.html
+    - About.md
+    - Step-1-Parts-List.md
+    - Step-2-Hardware-Build.md
+    - Step-3-Software-Setup.md
+    - Step-4-Data-Visualization.md
+    - Step-5-Wiring-Things.md
+
+plugins:
+    - search
+    - alternate-link
