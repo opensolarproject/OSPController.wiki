@@ -39,7 +39,7 @@
 
      [![wiring](images/ESP32-WROOM_CP2102_Pinout_thumbnail.jpg)](images/ESP32-WROOM_CP2102_Pinout_painted.jpg)
 
-    I always paint a red dot next to jumper wires to keep them straight:
+     I always paint a red dot next to jumper wires to keep them straight.
 
 ### 6. Voltage divider
    
