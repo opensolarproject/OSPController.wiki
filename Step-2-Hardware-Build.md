@@ -8,9 +8,9 @@
 
 ## Setting up the DPS5005 PSU
 
-  | [![dps wiring](images/dps5005-wiring.jpg)](images/dps5005-wiring.jpg) |
-  | --- |
-  | Wiring of the DPS5005 |
+  | [![dps wiring](images/dps5005-wiring.jpg)](images/dps5005-wiring.jpg) | [![dps connected](images/dps5005-front.jpg)](images/dps5005-front.jpg) |
+  | --- | --- |
+  | Wiring of the DPS5005 | Front of the DPS connected to an ESP32 |
 
   - ESP32 GND to DPS's molex pin 1, ground
   - ESP32 GPIO-16(RX) to DPS pin 2
