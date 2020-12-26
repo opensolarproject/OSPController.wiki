@@ -9,13 +9,15 @@ There are now two options for DC-DC conversion now and more to come in the futur
 | The Drok is the more powerful option. 720W theoretical max power, 12A max current. Beast! | The DPS5005 is less powerful and more expensive but can be assembled without soldering a thing!* It maxes out at 50V input and 5A output so it's suitable for _most_ installations and _**it's what I now recommend**_ to people because of its super easy setup. |
 | Cons: <ul><li>Requires a voltage divider in order to measure the solar panel voltage that needs resistors and soldering. See the [hardware build page](Step-2-Hardware-Build).</li><li>Needs an additional active cooling fan (in most cases)</li></ul> | Cons: <ul><li>*You'll need a simple adapter cable. See the [hardware build page](Step-2-Hardware-Build). It can be soldered, crimped, or, if you ask nicely on discord, mailed to you in a paper envelope.</li><li>It's less than half as powerful so I'd super recommend (at least 24V) batteries</li></ul> |
 
-More DC-DC power supplies are in the works too. If you've already got one and are curious if it will/could work ping me (tim) on the [discord channel](https://discord.gg/GtR3JShfGu) with a link/specs and let's talk. 
+More DC-DC power supplies are in the works too. If you've already got one and are curious if it will/could work ping me (tim) on the [discord channel](https://discord.gg/GtR3JShfGu) with a link/specs and let's talk.
 
 ## Microcontroller Parts List
 
 | Thing | ~Price | Links | Notes |
 | --- | --- | --- | --- |
-| ESP32 | $8-$10 | [amazon](https://www.amazon.com/gp/product/B07PP1R8YK) [ali search](https://www.aliexpress.com/wholesale?SearchText=esp32+nodemcu) |The brain of it all. Measures the solar panel voltage and controls the DROK over serial. Almost any esp32 _can_ work, but right now I'm targeting the **nodemcu esp32s**. Anything else and you'll have to change the `pinInvolt_` in the code. |
+| ESP32 | $8-$10 | [amazon](https://www.amazon.com/gp/product/B07PP1R8YK) [ali search](https://www.aliexpress.com/wholesale?SearchText=esp32+nodemcu) |The brain of it all. Measures the solar panel voltage and controls the DROK over serial. Right now I'm targeting the **nodemcu esp32s**. Anything else and you'll have to change the `pinInvolt_` in the code. |
+
+The project should work with almost _any_ ESP32. Potentially even an ESP8266 (DPS5005 only-- the ADC is even worse than the ESP32). I've even got a development branch with display support for the insane $10 [M5Stick-C](https://m5stack.com/products/stick-c).. let's chat on discord if you're interested in testing.
 
 ## DPS5005 Parts List
 | Thing | ~Price | Links | Notes |
@@ -51,7 +53,7 @@ More DC-DC power supplies are in the works too. If you've already got one and ar
 
 | ![panel on my roof](images/roof.jpg) |
 | --- |
-| example of a simple install on my roof | 
+| example of a simple install on my roof |
 
 ## Battery install
 | Thing | ~Price | Links | Notes |
