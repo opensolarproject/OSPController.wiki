@@ -23,6 +23,7 @@ The project should work with almost _any_ ESP32. Potentially even an ESP8266 (DP
 | Thing | ~Price | Links | Notes |
 | --- | --- | --- | --- |
 | Power Supply | $27-40 | [amazon search](https://www.amazon.com/s?k=DPS5005+usb) or [ali search](https://www.aliexpress.com/wholesale?SearchText=DPS5005) | _**Make sure you get one with Bluetooth or USB**_! The firmware is different on devices that don't include either option and won't work sadly. |
+| Alternative option: | $40-50 | [amazon search](https://www.amazon.com/s?k=DPS5020+usb) or [ali search](https://www.aliexpress.com/wholesale?SearchText=DPS5020) | Alternatively this same supply is available in a 20A max version. I haven’t tested one yet but _**as long as it’s one with Bluetooth or USB**_ it should work fine in larger or lower voltage systems |
 | that's it! | $2-$8 | [amazon 5pack](https://www.amazon.com/gp/product/B07KQ6ZFXG) [ali search](https://www.aliexpress.com/wholesale?SearchText=LM2596) | Your DROK is _amazing_ but **fails** at cooling. **The fan only turns on at 5A** or above, and it can easily get toasty after hours at 2A. My solution is power the fan with a super cheap LM2596. It's a 3.0-40V to 1.5-35V voltage regulator that can also be used to power your ESP32. If your battery is > 40V (mine is) you'll want the LM2596-HV instead. See the  |
 
 ## Drok BKP6012 Parts List
