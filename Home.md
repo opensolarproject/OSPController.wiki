@@ -19,13 +19,17 @@ This is for: ☀️ someone that's a battery-geek and wants to be able to charge
 ## What is this exactly?
 A solar charge controller. A cheap off-the-shelf power supply + a cheap WiFi microcontroller. 
 
-[![](images/charts2.png)](Step-4-Data-Visualization)
+| [![dashboard charts](images/charts-grafana.png)](Step-4-Data-Visualization) |
+:-------------------------:|
+| A dashboard view using Grafana (for charts) and InfluxDB (for data storage) |
+
 
 * Costs less than [$40 in total parts](Step-1-Parts-List)
 * Works with 12 - 82VDC Solar Panels, (enabling big and efficient series strings of panels!)
 * Works with 3 - 60VDC batteries. Directly charge your high-voltage eBike batteries!
+* Now runs with different power supply options for extra flexibility
 * Is open source, modify it as you wish!
-* Connects to your MQTT smart home
+* Connects with open source MQTT protocol. Add to your smart home or chart data with [beautufil graphs](Step-4-Data-Visualization).
 * Lets you own [your own data](Step-4-Data-Visualization)
 * Gives you graphs and charts about your system from anywhere
 
@@ -35,8 +39,9 @@ It's a MPPT, [Maximum Power Point Tracking](https://en.wikipedia.org/wiki/Maximu
 ![](images/block_diagram.png)
 
 ## What it looks like
-![](images/roof.jpg)
-![](images/layed_out.jpg)
+![panel on my roof](images/roof.jpg)
+![DPS power supply](images/dps5005-front.jpg)
+![DROK power supply](images/layed_out.jpg)
 
 ## What can you power with DC anyway?
 Most things in your life run on DC, you're just wasting power converting AC->DC with a trillion little 'wall-worts'. Get a couple super-efficient DC-DC converters and power:
