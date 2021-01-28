@@ -40,7 +40,7 @@ The project should work with almost _any_ ESP32. Potentially even an ESP8266 (DP
 | Power meter | ~$12 | [amazon](https://www.amazon.com/HiLetgo-6-5-100V-Voltmeter-Multimeter-Amperage/dp/B079JVGRSL) | Having a volt/amp/power/capacity meter is _super_ helpful. I have this HiLetgo DC 6.5-100V 0-20A meter because it goes up to 100V. |
 | Low voltage disconnect | ~$8 | [ali search](https://www.aliexpress.com/wholesale?SearchText=xy-cd60) | If you're charging a battery bank like I am-- you'll probably want some extra protection for your battery to keep from discharging it too far. Make sure to get one that works with your battery voltage, this XY-CD60 works up to 60V |
 | Caps & resistors | $0.02-$8 |  | You may want a couple of 1.0 µF (or so) Capacitors and common 1-100k resistors (depending on your input voltage). Use them to smooth out the incoming voltage otherwise it's unmeasurable. If you don't have any get a variety pack from [amazon](https://www.amazon.com/RLECS-Electronic-Assortment-Monolithic-Capacitors/dp/B07YJPG78C) or aliexpress. |
-| Replacement transistors | ~$5 | [amazon](https://www.amazon.com/gp/product/B00CHTLAIS) | Just in case your fan dies and your drok fails– 99% chance it just needs a new one of these. Probably won't need them but just in case. |
+| Replacement transistors | ~$5 | [amazon](https://www.amazon.com/s?k=irf540+mosfe) | If your fan dies and your Drok fails– 99% chance it just needs a replacement power transistor. |
 
 ## Solar install
 * _Go to the [wiring page](Step-5-Wiring-Things) for more info on how I'm _not an expert_ on the outdoor part of a solar power system! These are some general things you'll need, not an exhaustive list._
