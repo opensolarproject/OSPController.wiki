@@ -10,6 +10,7 @@ Right now there a few main ways for visualization I really recommend:
     - I recommend this if you've already got one running anyway.
     - Hands-down the best charting, customizability, prettiest, most open-source, option.
     - Most difficult / involved to setup.
+    - Here's the [JSON model](grafana-model.json) I created for my dashboard, feel free to start with that! Please share your results and improvements!
  
  1. [Adafruit.io](https://adafruit.io) (or perhaps thingsboard.io) Online Service
     - Free, but limited number of data-streams and limited data rate
