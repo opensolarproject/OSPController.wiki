@@ -1,7 +1,7 @@
 | [Home](Home) | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
-Here's the story of why I built this project. I want to hear yours! Come join the discord!
+Here's the story of why I built this project. I want to hear yours! Come join [the discord](https://discord.gg/GtR3JShfGu) chat forum!
 
 If you'd like a more detailed rundown on how the system technically works check out the new [MPPT Algorithm](The-MPPT-Algorithm) page.
 
