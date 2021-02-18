@@ -18,7 +18,7 @@ Turns out my favorite swiss-army-knife for power-conversion, my $22 Drok [DKP601
 
 I found some excellent used LiFePO4 batteries on craigslist and set-about making my own MPPT to tie it all together, of course using my favorite microcontroller, the venerable ESP32. It'd have the ADC resolution I'd need to accurately read the input voltage, enough uarts to talk to everything, and WiFi so I could interface and exfiltrate the data.
 
-## Some kinda vital thoughts on relative efficiencies
+## Comparing efficiencies: eWheel vs Tesla
 
 |Tesla p100d|eWheel (my KS18XL)|
 |:-|:-|
