@@ -18,7 +18,9 @@ This project supports a few different options for DC-DC power supplies. This is 
 
 ## Video of the hardware build
 
-[![hardware build video](https://img.youtube.com/vi/8xdS9hcqlIg/sddefault.jpg)](https://www.youtube.com/watch?v=8xdS9hcqlIg)
+| [![hardware build video](https://img.youtube.com/vi/8xdS9hcqlIg/maxresdefault.jpg)](https://www.youtube.com/watch?v=8xdS9hcqlIg) |
+| --- |
+| Hardware build youtube video ([youtu.be/8xdS9hcqlIg](https://youtu.be/8xdS9hcqlIg)) |
 
 ## Setting up the Drok
 
