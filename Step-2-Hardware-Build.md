@@ -1,7 +1,7 @@
 | [Home](Home) | [1:Parts](Step-1-Parts-List) | [2:Hardware](Step-2-Hardware-Build) | [3:Software](Step-3-Software-Setup) | [4:Data](Step-4-Data-Visualization) | [5:Wiring](Step-5-Wiring-Things) | [About](About) |
 | --- | --- | --- | --- | --- | --- | --- |
 
-This project supports a few different options for DC-DC power supplies. This is the page for the DPS5005/DPS5020 supplies, the Drok is on a [separate page](Wiring-the-drok.md).
+This project supports a few different options for DC-DC power supplies. This is the page for the DPS5005/DPS5020 supplies, the Drok is on a [separate page](Wiring-the-drok).
 
 ## Setting up the DPS5005 PSU
 
