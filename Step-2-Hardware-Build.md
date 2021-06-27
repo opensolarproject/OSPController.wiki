@@ -13,6 +13,7 @@ This project supports a few different options for DC-DC power supplies. This is 
   - ESP32 GPIO-16(RX) to DPS pin 2
   - ESP32 GPIO-17(TX) to DPS pin 3
   - DO NOT connect _anything_ to DPS pin 4. It can only provide 5V ~50mA, it's an easy way to kill your PSU.
+  - Set the DPS baud rate to 19200: hold the _up_ button while powering on the power supply to get into the configuration menu and change it from 9600. 
 
   That's it! Connect in your solar panel (with breaker!) to the in- & in+ screw-terminals. Connect out- out+ to your battery (with breaker!) and go to [3:Software](Step-3-Software-Setup).
 
