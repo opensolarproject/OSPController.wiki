@@ -25,4 +25,4 @@ This project supports a few different options for DC-DC power supplies. This is 
 
 ## Setting up the Drok
 
-Moved to a [separate page](Wiring-the-drok.md)!
+Moved to a [separate page: _Wiring the drok_](Wiring-the-drok)!
